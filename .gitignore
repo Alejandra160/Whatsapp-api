@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# WhatsApp session data
+.wwebjs_cache/
+.wwebjs_auth/
+
+# Token storage (contains sensitive JWT tokens)
+tokens.json
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
